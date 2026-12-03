@@ -46,7 +46,7 @@ window.ITEMS = [
     image: "https://pohesia.com/cdn/shop/files/SILVER-EARCUFF-AMED-Pohesia-Bijoux-Argent-925-dores-Or-24K-boucles-piercings-colliers-earcuffs.jpg?v=1755458289&width=800", rayon: "bijoux", icon: "earcuff",
     name: "Earcuff Amed",
     shop: "Pohésia", price: "24 €",
-    joke: "Pas besoin de percer, donc aucune excuse pour ne pas me l'offrir.",
+    joke: "J'ai envie d'un nouveau trou, mais j'ai trop peur de me faire percer. Alors pour l'instant, ce sera ça.",
     note: "Version argent, pas dorée ! Le lien ouvre la dorée, pense à changer la couleur.",
     url: "https://pohesia.com/products/earcuff-asymetrique-sans-trou-amed-dore",
   },
