@@ -61,7 +61,7 @@ window.ITEMS = [
   {
     id: "rare-beauty",
     image: "https://media.sephora.eu/content/dam/gdam/europe/digital/pim/published/R/RARE_BEAUTY/773569/372718-media_swatch.jpg?scaleWidth=750&scaleHeight=750&scaleMode=fit", rayon: "beaute", icon: "parfum",
-    name: "Coffret Rare Beauty, 3 minis du même parfum",
+    name: "Coffret Rare Beauty, 2 minis du même parfum",
     shop: "Sephora", price: "~37 €",
     joke: "Pour que tout le monde se retourne dans la rue en se disant que je sens trop bon.",
     url: "https://www.sephora.fr/p/mini-rare-eau-de-parfum-set---mini-coffret-eau-de-parfum-P10062621.html",
