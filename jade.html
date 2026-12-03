@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8f1">
+  <meta name="robots" content="noindex">
+  <title>Ma liste de Noël</title>
+  <link rel="preload" href="fredoka-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="jade">
+  <div class="blobs"><span></span><span></span><span></span></div>
+  <div class="snow" aria-hidden="true"></div>
+
+  <section class="intro" id="intro">
+    <div class="intro-text">
+      <span class="tag">Version sans spoiler</span>
+      <h1>Coucou Jade. Ici, tu vois ta liste <em>et rien d'autre.</em></h1>
+      <p class="sub">Appuie sur le nez du renne pour entrer.</p>
+    </div>
+    <div class="deer" id="deer"></div>
+    <div class="hint"><span id="hint-text">Il est un peu timide…</span></div>
+  </section>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="avatar" data-deer></div>
+        <div class="brand">Ma liste<small>sans spoiler</small></div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <h2>Ta liste, zéro indice.</h2>
+        <p>Ici tu ne vois pas ce qui a été pris. Le lien à envoyer à ta famille, c'est la page d'accueil du site.</p>
+      </section>
+      <div class="error" id="error"></div>
+      <section class="grid" id="grid"></section>
+      <p class="empty" id="empty"></p>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="config.js"></script>
+  <script src="items.js"></script>
+  <script src="icons.js"></script>
+  <script src="deer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
