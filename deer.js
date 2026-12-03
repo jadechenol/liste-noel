@@ -22,6 +22,10 @@
       <!-- écharpe -->
       <path d="M62 180 Q110 204 158 180 L162 200 Q110 224 58 200 Z" fill="#bfe8d4"/>
       <path d="M128 196 Q134 214 130 232 L114 228 Q118 212 116 200 Z" fill="#a6dcc2"/>
+      <!-- étiquette prénom -->
+      <path d="M110 200 L110 210" stroke="#a6dcc2" stroke-width="3"/>
+      <rect x="72" y="208" width="76" height="24" rx="12" fill="#fff" stroke="#ffc7d4" stroke-width="2.5"/>
+      <text x="110" y="225" text-anchor="middle" font-family="Fredoka, Nunito, sans-serif" font-weight="600" font-size="14" fill="#f0577f">Paillette</text>
       <!-- tête -->
       <ellipse cx="110" cy="122" rx="72" ry="66" fill="#d9a27a"/>
       <path d="M96 60 Q102 46 110 58 Q118 46 124 60" fill="#d9a27a"/>
