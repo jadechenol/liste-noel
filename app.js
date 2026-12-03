@@ -193,9 +193,10 @@
   document.getElementById("sheet-yes").addEventListener("click", async (e) => {
     const id = pending;
     if (!id) return;
-    e.currentTarget.disabled = true;
+    const btn = e.currentTarget;
+    btn.disabled = true;
     const { status, data } = await post({ id, action: "take" });
-    e.currentTarget.disabled = false;
+    btn.disabled = false;
     closeSheet();
     if (status === 200 && data.token) {
       const t = loadTokens(); t[id] = data.token; saveTokens(t);
